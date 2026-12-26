@@ -1,0 +1,29 @@
+{
+ "id": "/in-tem-pc-1001",
+ "name": "In Tem PC 1001",
+ "short_name": "In Tem 1001",
+ "start_url": "../",
+ "scope": "../",
+ "display": "standalone",
+ "background_color": "#f2f5fb",
+ "theme_color": "#0039a6",
+ "lang": "vi",
+ "icons": [
+  {
+   "src": "tem-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "tem-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "tem-icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
